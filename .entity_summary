@@ -1,0 +1,7 @@
+- Mitarbeiter (mitarbeiter): vorname[string/text], nachname[string/text], personalnummer[string/text], abteilung[lookup/select], telefon[string/tel], email[string/email]
+- Werkzeuge & Geräte (werkzeuge_&_geraete): bezeichnung[string/text], kategorie[lookup/select], inventarnummer[string/text], hersteller[string/text], modell[string/text], seriennummer[string/text], anschaffungsdatum[date/date], standort[string/text], zustand[lookup/radio], pruefintervall_monate[number], bild[file], bemerkung_werkzeug[string/textarea]
+- Ausleihe & Rückgabe (ausleihe_&_rueckgabe): werkzeug[applookup/select], mitarbeiter[applookup/select], ausleihdatum[date/date], geplante_rueckgabe[date/date], tatsaechliche_rueckgabe[date/date], einsatzort[string/text], zustand_ausleihe[lookup/select], zustand_rueckgabe[lookup/select], bemerkung_ausleihe[string/textarea]
+  → werkzeug links to app_id 69c50c90d1a7d834b70d2d60
+  → mitarbeiter links to app_id 69c50c8b947aa7d8df76d716
+- Wartung & Prüfung (wartung_&_pruefung): werkzeug_wartung[applookup/select], pruefart[lookup/select], pruefdatum[date/date], naechstes_pruefdatum[date/date], pruefer_vorname[string/text], pruefer_nachname[string/text], ergebnis[lookup/radio], naechste_massnahme[string/textarea], pruefbericht[file], bemerkung_wartung[string/textarea]
+  → werkzeug_wartung links to app_id 69c50c90d1a7d834b70d2d60
